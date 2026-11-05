@@ -93,7 +93,7 @@ def summarize():
     try: 
         # Sending the message to Claude & waiting for a response
         message = client.messages.create(
-            model="claude-haiku-4-5",
+            model="claude-haiku-5-5",
             max_tokens=4096,
             messages=[{"role": "user", "content": prompt}]
         )
