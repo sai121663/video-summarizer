@@ -89,17 +89,21 @@ body { -webkit-text-size-adjust: 100%; }
   .summary-content h3 { font-size: 16px; font-weight: 600; line-height: 1.3; margin: 24px 0 6px; color: #c8c8c8; }
   /* Title: largest, bold, centered with a divider underneath */
   .summary-content h1,
-  .summary-content > .read-aloud-btn + :is(h1, h2, h3) { font-size: 22px; line-height: 1.3; margin: 14px 0 16px; color: #ffffff; }
+  .summary-content > .read-aloud-btn + :is(h1, h2, h3) { font-size: 22px; line-height: 1.3; margin: 28px 0 16px; color: #ffffff; }
   .summary-content p, .summary-content li { margin: 0 0 10px; }
-  .summary-content > :first-child, .summary-content button + * { margin-top: 16px; }
+  .summary-content > :first-child, .summary-content button + * { margin-top: 28px; }
   .summary-content ul, .summary-content ol { padding-left: 20px; }
 
-  /* Read Aloud: compact secondary pill, centered to line up with the centered title */
+  /* Read Aloud: small pill pinned to the card's top-right corner */
+  .summary-card { position: relative; }
   .read-aloud-btn {
+    position: absolute;
+    top: 8px;
+    right: 8px;
     width: auto;
-    margin: 0 auto 4px;
-    padding: 6px 14px;
-    font-size: 13px;
+    margin: 0;
+    padding: 4px 10px;
+    font-size: 12px;
     font-weight: 500;
     border-radius: 999px;
     border: 1px solid #ff3b30;
