@@ -35,6 +35,8 @@ body { -webkit-text-size-adjust: 100%; }
 .left-col { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: center; }
 .right-col { flex: 2; min-width: 0; text-align: left; }
 
+.summary-card { padding: 24px; line-height: 1.7; }
+
 /* Long summaries / tables / code must not push the page wider than the screen */
 .summary-content { overflow-wrap: anywhere; }
 .summary-content img { max-width: 100%; height: auto; }
@@ -49,6 +51,16 @@ body { -webkit-text-size-adjust: 100%; }
   .title-text { font-size: 22px; line-height: 1.2; }
   .columns { flex-direction: column; align-items: stretch; gap: 24px; }
   .left-col, .right-col { flex: none; width: 100%; }
+
+  /* Summary text: smaller type and tighter spacing so more fits on a phone screen */
+  .summary-card { padding: 16px; line-height: 1.55; }
+  .summary-content { font-size: 15px; }
+  .summary-content h1 { font-size: 21px; line-height: 1.3; margin: 16px 0 10px; }
+  .summary-content h2 { font-size: 19px; line-height: 1.3; margin: 18px 0 8px; }
+  .summary-content h3 { font-size: 17px; line-height: 1.3; margin: 16px 0 6px; }
+  .summary-content p, .summary-content li { margin: 0 0 10px; }
+  .summary-content ul, .summary-content ol { padding-left: 20px; }
+  .summary-content th, .summary-content td { padding: 6px 8px !important; font-size: 14px; }
 }
 
 /* Small phones */

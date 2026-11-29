@@ -215,11 +215,9 @@ return (
           {/* Right side - summary */}
           <div className="right-col">
             {(loading || summary) && (
-              <div style={{
+              <div className="summary-card" style={{
                 backgroundColor: "#1a1a1a",
                 borderRadius: "12px",
-                padding: "24px",
-                lineHeight: "1.7",
                 border: "1px solid #333",
                 fontFamily: "'Inter', 'sans-serif'",
               }}>
