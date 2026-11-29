@@ -94,12 +94,12 @@ body { -webkit-text-size-adjust: 100%; }
   .summary-content > :first-child, .summary-content button + * { margin-top: 16px; }
   .summary-content ul, .summary-content ol { padding-left: 20px; }
 
-  /* Read Aloud: compact secondary pill on the right instead of a full-width red bar */
+  /* Read Aloud: compact secondary pill, centered to line up with the centered title */
   .read-aloud-btn {
     width: auto;
-    margin: 0 0 4px auto;
-    padding: 7px 14px;
-    font-size: 14px;
+    margin: 0 auto 4px;
+    padding: 6px 14px;
+    font-size: 13px;
     font-weight: 500;
     border-radius: 999px;
     border: 1px solid #ff3b30;
