@@ -4,6 +4,7 @@ import youtubeLogo from './assets/youtube-logo.png'
 import remarkGfm from 'remark-gfm'
 import '@fontsource/inter'
 import '@fontsource/poppins'
+import './App.css'
 
 function App() {
 
@@ -128,26 +129,20 @@ const handleReadAloud = () => {
   }
 
 return (
-    <div style={{
-      minHeight: "100vh",
-      backgroundColor: "#0f0f0f",
-      color: "#ffffff",
-      fontFamily: "'Segoe UI', sans-serif",
-      padding: "40px 20px"
-    }}>
-      <div style={{ maxWidth: "1200px", margin: "0 auto" }}>
+    <div className="app">
+      <div className="app-inner">
 
         {/* Title */}
-        <div style={{ display: "flex", alignItems: "center", gap: "12px", marginBottom: "40px", justifyContent: "center" }}>
-          <img src={youtubeLogo} alt="YouTube Logo" style={{ width: "50px" }} />
-          <h1 style={{ margin: 0, fontSize: "28px", fontWeight: "700" }}>YouTube Video Summarizer</h1>
+        <div className="title-row">
+          <img src={youtubeLogo} alt="YouTube Logo" className="title-logo" />
+          <h1 className="title-text">YouTube Video Summarizer</h1>
         </div>
 
         {/* Two column layout */}
-        <div style={{ display: "flex", gap: "40px", alignItems: "flex-start" }}>
+        <div className="columns">
 
           {/* Left side - inputs */}
-          <div style={{ flex: 1, display: "flex", flexDirection: "column", alignItems: "center"}}>
+          <div className="left-col">
             
             <input
               type="text"
@@ -218,7 +213,7 @@ return (
           </div>
 
           {/* Right side - summary */}
-          <div style={{ flex: 2, textAlign: "left" }}>
+          <div className="right-col">
             {(loading || summary) && (
               <div style={{
                 backgroundColor: "#1a1a1a",
