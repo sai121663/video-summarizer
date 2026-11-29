@@ -225,10 +225,7 @@ return (
                 <style>{`
                     @keyframes spin {from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
 
-                    {/* Centers the title from the anthropic API response */}
-                    .summary-content h1 {text-align: center; }
-
-                    {/* Adds borders/grid lines to tables */}
+                    /* Adds borders/grid lines to tables */
                     .summary-content table { border-collapse: collapse; width: 100%; margin: 16px 0; }
                     .summary-content th, .summary-content td { border: 1px solid #444; padding: 8px 12px; text-align: left; }
                     .summary-content th { background-color: #2a2a2a; color: #ff0000; }
