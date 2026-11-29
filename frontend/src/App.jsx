@@ -268,19 +268,7 @@ return (
                     {summary && (
                       <button
                         onClick={handleReadAloud}
-                        style={{
-                          padding: "12px 28px",
-                          fontSize: "16px",
-                          borderRadius: "10px",
-                          border: "1px solid #ff0000",
-                          backgroundColor: isPlaying ? "#cc0000" : "red",
-                          color: "black",
-                          cursor: "pointer",
-                          fontWeight: "600",
-                          width: "100%",
-                          marginTop: "10px",
-                          fontFamily: "'Poppins', sans-serif"
-                        }}
+                        className={`read-aloud-btn${isPlaying ? " playing" : ""}`}
                       >
                         {isPlaying ? "⏸ Pause" : "🔊 Read Aloud"}
                       </button>

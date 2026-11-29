@@ -43,6 +43,23 @@ body { -webkit-text-size-adjust: 100%; }
 .summary-content pre { overflow-x: auto; max-width: 100%; }
 .summary-content table { display: block; overflow-x: auto; max-width: 100%; }
 
+/* Read Aloud button (desktop look unchanged from the old inline styles) */
+.read-aloud-btn {
+  display: block;
+  width: 100%;
+  margin-top: 10px;
+  padding: 12px 28px;
+  font-size: 16px;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  border-radius: 10px;
+  border: 1px solid #ff0000;
+  background-color: red;
+  color: black;
+  cursor: pointer;
+}
+.read-aloud-btn.playing { background-color: #cc0000; }
+
 /* Tablet and phone: stack the columns */
 @media (max-width: 800px) {
   .app { padding: 24px 16px; }
@@ -61,6 +78,20 @@ body { -webkit-text-size-adjust: 100%; }
   .summary-content p, .summary-content li { margin: 0 0 10px; }
   .summary-content > :first-child, .summary-content button + * { margin-top: 16px; }
   .summary-content ul, .summary-content ol { padding-left: 20px; }
+
+  /* Read Aloud: compact secondary pill on the right instead of a full-width red bar */
+  .read-aloud-btn {
+    width: auto;
+    margin: 0 0 4px auto;
+    padding: 7px 14px;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 999px;
+    border: 1px solid #ff3b30;
+    background-color: transparent;
+    color: #ffffff;
+  }
+  .read-aloud-btn.playing { background-color: #ff0000; border-color: #ff0000; }
   .summary-content th, .summary-content td { padding: 6px 8px !important; font-size: 14px; }
 }
 
