@@ -98,8 +98,15 @@ def summarize():
             messages=[{"role": "user", "content": prompt}]
         )
 
+        # The response can include non-text blocks (e.g. a thinking block) before the answer,
+            # so only keep the text blocks instead of assuming content[0] is text
+        summary = "".join(block.text for block in message.content if block.type == "text").strip()
+
+        if not summary:
+            return jsonify({'error': 'The AI returned an empty summary. Please try again.'}), 502
+
         # Returning Claude's response as a JSON for React to display
-        return jsonify({'summary': message.content[0].text})
+        return jsonify({'summary': summary})
 
     except anthropic.RateLimitError: 
         return jsonify({'error': 'AI service limit reached. Please try again later.'}), 429
